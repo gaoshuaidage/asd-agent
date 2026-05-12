@@ -1,0 +1,6 @@
+fastapi[all]==0.111.0
+langchain>=1.0.0,<2.0.0
+langchain-openai>=1.0.0,<2.0.0
+langgraph>=0.2.0
+langchain-mcp-adapters
+redis>=5.0.0
